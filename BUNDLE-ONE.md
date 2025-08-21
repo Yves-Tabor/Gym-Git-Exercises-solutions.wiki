@@ -85,4 +85,6 @@ git stash pop stash@{0} : Restores the stash for `team.html`. Make sure index is
 
 git reset --hard HEAD: Resets working directory to the last commit — discards `team.html` and any unstaged changes.
 
-===BUNDLE ONE END===
+
+
+__END OF FIRST BUNDLE__
